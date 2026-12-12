@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+}
+h1 {
+    margin-bottom: 30px;
+    text-align: center;
+}
+.productCard {
+    background-color: #fefefe;
+    box-shadow: 0 0 10px inset rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    padding: 5px;
+    padding-inline: 10px;
+    width: 300px;
+    height: 700px;
+    margin-inline: 10px;
+}
+.productCard h3 {
+    text-align: center;
+}
+.product-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+.img {
+    border: 1px solid black;
+    border-radius: 10px;
+    display: block;
+    margin: 10px auto;
+}
+.comprar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+button {
+    width: 100px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: #fefefe;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transition: all 0.1s;
+}
+button:hover{
+    transform: scale(1.1);
+}
+button:active {
+    background-color: #f0f0f0;
+    box-shadow: 0 0 10px inset rgba(0, 0, 0, 0.5);
+    transform: scale(1.0);
+}
