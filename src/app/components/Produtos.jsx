@@ -32,8 +32,10 @@ export default function Produtos() {
                         <p>
                             <strong>Acompanha:</strong> {item.acompanha}
                         </p>
-                        <h4>{item.preco}</h4>
-                        <Comprar />
+                        <div className="card-rodape">
+                            <h4>{item.preco}</h4>
+                            <Comprar />
+                        </div>
                     </article>
                 ))}
             </section>
